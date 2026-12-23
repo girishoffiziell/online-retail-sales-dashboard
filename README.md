@@ -116,3 +116,6 @@ Optimize Sales Planning: Use weekly sales patterns to improve inventory and oper
 This project demonstrates the use of Microsoft Power BI for analyzing online retail sales data and generating meaningful business insights.
 Through data cleaning, data modeling, DAX calculations, and interactive visualizations, the project provides an overview of revenue performance, order trends, product performance, and geographical sales distribution.
 The project helped develop practical skills in data analysis, business intelligence, and data visualization.
+
+Dashboard Preview
+[Online Retail Sales Dashboard](./Screenshot%202026-12-22%20160045.png)
